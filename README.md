@@ -21,14 +21,14 @@ The internship focuses on identifying security vulnerabilities, developing pract
 
 ## 📂 Internship Tasks
 
-| Task | Project | Status |
+| Task | Project | Documentation |
 |---|---|---|
-| 01 | Bug Bounty Hunting | 🟡 In Progress |
-| 02 | Advanced TryHackMe Lab Development | ⚪ Not Started |
-| 03 | Vulnerability Research & Disclosure | ⚪ Not Started |
-| 04 | Hack The Box – Insane Machine | ⚪ Not Started |
-| 05 | Hack The Box – Medium Machine | ⚪ Not Started |
-| 06 | Responsible Vulnerability Disclosure | ⚪ Not Started |
+| 01 | Bug Bounty Hunting | [View Task](./Task-01-Bug-Bounty/) |
+| 02 | TryHackMe Lab Development | [View Task](./Task-02-TryHackMe-Lab/) |
+| 03 | Vulnerability Research | [View Task](./Task-03-Bug-Bounty/) |
+| 04 | HTB Insane Machine | [View Task](./Task-04-HTB-Insane/) |
+| 05 | HTB Medium Machine | [View Task](./Task-05-HTB-Medium/) |
+| 06 | Responsible Disclosure | [View Task](./Task-06-Bug-Bounty/) |
 
 ## 🛠️ Tools & Technologies
 
