@@ -1,0 +1,22 @@
+
+flowchart TD
+    A[Student / Instructor] --> B[Firefox Browser]
+    B --> C[Local Training Environment]
+
+    C --> D[SQL Injection Lab]
+    C --> E[IDOR Lab]
+    C --> F[XSS Lab]
+    C --> G[Authentication Lab]
+    C --> H[Security Misconfiguration Lab]
+    C --> I[OWASP Juice Shop]
+
+    D --> J[Testing and Observation]
+    E --> J
+    F --> J
+    G --> J
+    H --> J
+    I --> J
+
+    J --> K[Evidence Collection]
+    K --> L[Experiment Reports]
+    L --> M[GitHub Project Documentation]

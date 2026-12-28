@@ -1,0 +1,17 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Temporary files
+*.save
+*.tmp
+
+# Local databases
+# Keep training.db only if intentionally required as a lab asset.
+
+# Local SQLite databases
+*.db
